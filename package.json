@@ -1,12 +1,12 @@
 {
-  "name": "chiasmus",
+  "name": "@iflow-mcp/yogthos-chiasmus",
   "version": "0.1.17",
   "type": "module",
   "description": "Neurosymbolic verification engine - MCP server for formal reasoning with Z3 and Tau Prolog",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "chiasmus": "dist/mcp-server.js"
+    "iflow-mcp_yogthos-chiasmus": "dist/mcp-server.js"
   },
   "exports": {
     ".": {
